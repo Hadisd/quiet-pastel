@@ -317,6 +317,22 @@
     },
     {
       "scope": [
+        "string.other.link"
+      ],
+      "settings": {
+        "foreground": "#b2c3fe"
+      }
+    },
+    {
+      "scope": [
+        "meta.separator"
+      ],
+      "settings": {
+        "foreground": "#878ea7"
+      }
+    },
+    {
+      "scope": [
         "invalid"
       ],
       "settings": {
@@ -655,6 +671,22 @@
       "settings": {
         "foreground": "#828aa4",
         "fontStyle": "strikethrough"
+      }
+    },
+    {
+      "scope": [
+        "md.string.other.link"
+      ],
+      "settings": {
+        "foreground": "#b2c3fe"
+      }
+    },
+    {
+      "scope": [
+        "md.meta.separator"
+      ],
+      "settings": {
+        "foreground": "#878ea7"
       }
     }
   ]

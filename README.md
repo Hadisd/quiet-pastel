@@ -31,16 +31,15 @@ To try a local copy, open **Settings → Plugins → Development folders…** an
 | --- | --- | --- |
 | Editor background | `#161823` | `#161823` |
 | Sidebar and tabs | `#11121a` | `#11121a` |
-| Text | `#99a3ab` | `#b4bcc2` |
-| Accent and operators | `#a17fbf` | `#cbaee3` |
-| Links | `#7587d1` | `#aab8f2` |
-| Types | `#77b5c3` | `#a6dbe6` |
-| Pink and red | `#d45c6f` | `#f68a9b` |
-| Orange | `#d77e48` | `#fba46f` |
-| Yellow | `#aaa55c` | `#cfca7c` |
-| Functions | `#a0cb6a` | `#c8ee98` |
-| Git added | `#95bc67` | `#bbe08f` |
-| Aqua | `#83c0a0` | `#b3e4cb` |
+| Text | `#9ea3ad` | `#bcc1c9` |
+| Accent and operators | `#b694d4` | `#d6b6f3` |
+| Links | `#8da0e7` | `#b2c3fe` |
+| Types | `#4eb5c8` | `#7bd6e8` |
+| Pink and red | `#da8b94` | `#faaeb6` |
+| Orange | `#d6926c` | `#f6b591` |
+| Yellow | `#b0a75c` | `#d0c983` |
+| Functions and git added | `#90b16f` | `#b2d294` |
+| Aqua | `#66b893` | `#8ed8b5` |
 
 ## License
 
